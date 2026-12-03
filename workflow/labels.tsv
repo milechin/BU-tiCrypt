@@ -1,0 +1,14 @@
+doc-update	1d76db	A BU document may be out of date
+faq-gap	0e8a16	FAQ question we can now answer
+retest	fbca04	Needs a test on BU's deployment
+sysadmin-question	d93f0b	Needs an answer from the sysadmin
+apps-team-task	5319e7	The Apps team can finish this itself
+ask-sysadmin	b60205	Depends on BU configuration or an admin
+applies-now	0075ca	BU runs the version that introduced the change
+not-yet-at-bu	c5def5	BU is older than the version that introduced the change
+on-hold	cfd3d7	Waiting on something outside the Apps team
+faq	bfdadc	Touches FAQ-internal.md
+readme	bfdadc	Touches README.md
+training-outline	bfdadc	Touches training-outline.md
+file-transfer-guide	bfdadc	Touches doc/tiCrypt_FileTransfer_Guide
+slurm-doc	bfdadc	Touches doc/slurm
