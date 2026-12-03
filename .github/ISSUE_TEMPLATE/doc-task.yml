@@ -1,0 +1,57 @@
+name: Documentation task
+description: A change to the BU tiCrypt docs, usually raised from the weekly vendor report
+title: "[ID] Short description"
+body:
+  - type: input
+    id: tracker_id
+    attributes:
+      label: Tracker ID
+      description: ID from BU-DOC-IMPACT.md (A, B, C or D plus a number)
+      placeholder: B12
+    validations:
+      required: true
+  - type: textarea
+    id: what_changed
+    attributes:
+      label: What changed
+      description: Plain language, with the vendor link
+    validations:
+      required: true
+  - type: dropdown
+    id: bu_version
+    attributes:
+      label: Applies to BU?
+      options:
+        - Applies to BU now
+        - Not yet at BU
+        - Unknown, ask the sysadmin
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: File and section to change
+      placeholder: FAQ-internal.md, General
+  - type: dropdown
+    id: answer_from
+    attributes:
+      label: Where the answer comes from
+      options:
+        - Apps team task (we can confirm it ourselves)
+        - Ask sysadmin (BU configuration or an admin)
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_text
+    attributes:
+      label: Proposed text
+      description: Optional draft or before/after text
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Done when
+      options:
+        - label: Sysadmin question answered (if any)
+        - label: Tested on a researcher account (if needed)
+        - label: Docs edited
+        - label: PR merged
